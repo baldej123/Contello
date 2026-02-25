@@ -1,2 +1,2 @@
-# Contello
-We create content for a Telegram channel and have fun
+# test
+We create test content and have fun
